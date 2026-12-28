@@ -1,0 +1,22 @@
+{
+  "id": "mail",
+  "name": "Mail",
+  "version": "1.0.0",
+  "author": "Zrzur",
+  "license": "PolyForm-Perimeter-1.0.0",
+  "icon": "art/icon.png",
+  "description": "The panel's letters in your own words and look, written like a letter. Letters to all or some people, sent in small steps, and a list of what went out and what failed.",
+  "keywords": ["mail", "email templates", "newsletter", "notifications", "smtp"],
+  "provider": "Mailx\\MailxProvider",
+  "autoload": { "Mailx\\": "php/" },
+  "requires": { "panel": "^2.0", "php": "^8.4", "sdk": "^2.0" },
+  "ui": {
+    "entry": "dist/client.js",
+    "mode": "native",
+    "prefix": "mailx",
+    "screens": [
+      { "id": "admin", "area": "admin", "path": "mail", "nav": { "label": "Mail", "icon": "mail", "order": 46 } },
+      { "id": "mine", "area": "account", "path": "mail", "nav": { "label": "Mail", "icon": "mail", "order": 32 } }
+    ]
+  }
+}
